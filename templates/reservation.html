@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Room Reservation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Panther Hotel Room Reservation</h1>
+
+        <form method="POST">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Check-in Date:</label>
+            <input type="date" name="checkin" required>
+
+            <label>Check-out Date:</label>
+            <input type="date" name="checkout" required>
+
+            <label>Room Type:</label>
+            <select name="room_type" required>
+                <option value="Single Room">Single Room</option>
+                <option value="Double Room">Double Room</option>
+                <option value="Suite">Suite</option>
+                <option value="Deluxe Room">Deluxe Room</option>
+            </select>
+
+            <button type="submit" class="btn">Submit</button>
+        </form>
+
+        <a href="{{ url_for('index') }}" class="link">Back to Home</a>
+    </div>
+</body>
+</html>
